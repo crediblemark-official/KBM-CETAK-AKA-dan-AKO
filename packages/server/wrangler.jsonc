@@ -8,6 +8,12 @@
   ],
   "ai": {
     "binding": "AI"
-  }
+  },
+  "hyperdrive": [
+    {
+      "binding": "HYPERDRIVE",
+      "id": "5ee98fc3130b4550bf1889cf07ec2002"
+    }
+  ]
 }
 
