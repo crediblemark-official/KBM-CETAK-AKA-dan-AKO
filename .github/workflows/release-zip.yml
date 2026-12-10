@@ -1,0 +1,46 @@
+name: Package All Downloads (.zip)
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+    inputs:
+      release_tag:
+        description: 'Tag Rilis (contoh: v1.1.38)'
+        required: true
+
+jobs:
+  zip-all:
+    name: Zip semua file rilis
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TAG: ${{ github.event.inputs.release_tag || github.ref_name }}
+    steps:
+      - name: ⏳ Tunggu 4 file (APK & EXE) tersedia di rilis
+        run: |
+          for i in $(seq 1 90); do
+            N=$(gh release view "$TAG" --repo "$GITHUB_REPOSITORY" --json assets -q '[.assets[].name | select(test("^Cetak-AK[AO](-Setup\\.exe|\\.apk)$"))] | length' 2>/dev/null || echo 0)
+            echo "Percobaan $i: $N/4 file siap"
+            [ "$N" -ge 4 ] && exit 0
+            sleep 30
+          done
+          echo "::error::File rilis belum lengkap setelah 45 menit"; exit 1
+
+      - name: 📥 Unduh semua file rilis
+        run: |
+          mkdir -p dl
+          gh release download "$TAG" --repo "$GITHUB_REPOSITORY" --dir dl \
+            --pattern 'Cetak-AKA.apk' --pattern 'Cetak-AKO.apk' \
+            --pattern 'Cetak-AKA-Setup.exe' --pattern 'Cetak-AKO-Setup.exe'
+
+      - name: 🗜️ Buat zip
+        run: |
+          cd dl
+          zip -r "../Cetak-AKA-AKO-${TAG}-Semua.zip" .
+
+      - name: 📤 Upload zip ke rilis
+        run: gh release upload "$TAG" "Cetak-AKA-AKO-${TAG}-Semua.zip" --repo "$GITHUB_REPOSITORY" --clobber

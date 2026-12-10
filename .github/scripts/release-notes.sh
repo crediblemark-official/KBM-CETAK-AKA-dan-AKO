@@ -28,6 +28,8 @@ Dua aplikasi sistem keuangan & operasional percetakan:
 | \`Cetak-AKA-Setup.exe\` | Windows (Desktop) | Installer Cetak-AKA untuk PC/laptop |
 | \`Cetak-AKO-Setup.exe\` | Windows (Desktop) | Installer Cetak-AKO untuk PC/laptop |
 
+| \`Cetak-AKA-AKO-$TAG-Semua.zip\` | Semua | Paket berisi keempat file di atas, sekali unduh |
+
 ### Perubahan terbaru
 
 EOF
