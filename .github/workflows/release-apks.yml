@@ -79,7 +79,7 @@ jobs:
           chmod +x gradlew
           ./gradlew assembleRelease
           mkdir -p ../../../build-artifacts
-          cp app/build/outputs/apk/release/app-release.apk ../../../build-artifacts/KBM-Operasional.apk
+          cp app/build/outputs/apk/release/app-release.apk ../../../build-artifacts/Cetak-AKA.apk
         env:
           KBM_STORE_FILE: kbm-release.jks
           KBM_STORE_PASSWORD: ${{ secrets.KBM_STORE_PASSWORD }}
@@ -92,7 +92,7 @@ jobs:
           chmod +x gradlew
           ./gradlew assembleRelease
           mkdir -p ../../../build-artifacts
-          cp app/build/outputs/apk/release/app-release.apk ../../../build-artifacts/KBM-Owner-Dashboard.apk
+          cp app/build/outputs/apk/release/app-release.apk ../../../build-artifacts/Cetak-AKO.apk
         env:
           KBM_STORE_FILE: kbm-release.jks
           KBM_STORE_PASSWORD: ${{ secrets.KBM_STORE_PASSWORD }}
@@ -133,6 +133,6 @@ jobs:
           draft: false
           prerelease: false
           files: |
-            build-artifacts/KBM-Operasional.apk
-            build-artifacts/KBM-Owner-Dashboard.apk
+            build-artifacts/Cetak-AKA.apk
+            build-artifacts/Cetak-AKO.apk
           body_path: ${{ steps.release_vars.outputs.notes_file }}

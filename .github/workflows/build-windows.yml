@@ -66,8 +66,8 @@ jobs:
         shell: bash
         run: |
           mkdir -p build-windows
-          cp apps/app1-operasional/dist-electron/*Setup*.exe build-windows/KBM-Operasional-Setup.exe || cp apps/app1-operasional/dist-electron/*.exe build-windows/KBM-Operasional-Setup.exe
-          cp apps/app2-owner/dist-electron/*Setup*.exe build-windows/KBM-Owner-Dashboard-Setup.exe || cp apps/app2-owner/dist-electron/*.exe build-windows/KBM-Owner-Dashboard-Setup.exe
+          cp apps/app1-operasional/dist-electron/*Setup*.exe build-windows/Cetak-AKA-Setup.exe || cp apps/app1-operasional/dist-electron/*.exe build-windows/Cetak-AKA-Setup.exe
+          cp apps/app2-owner/dist-electron/*Setup*.exe build-windows/Cetak-AKO-Setup.exe || cp apps/app2-owner/dist-electron/*.exe build-windows/Cetak-AKO-Setup.exe
           ls -lh build-windows/
 
       - name: 📤 Upload Windows Artifacts
@@ -105,6 +105,6 @@ jobs:
           draft: false
           prerelease: false
           files: |
-            build-windows/KBM-Operasional-Setup.exe
-            build-windows/KBM-Owner-Dashboard-Setup.exe
+            build-windows/Cetak-AKA-Setup.exe
+            build-windows/Cetak-AKO-Setup.exe
           body_path: ${{ steps.release_vars.outputs.notes_file }}
