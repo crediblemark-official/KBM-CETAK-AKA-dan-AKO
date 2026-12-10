@@ -13,7 +13,7 @@ on:
       release_name:
         description: 'Nama / Judul Rilis'
         required: false
-        default: 'KBM Percetakan Android APK Release'
+        default: 'Cetak-AKA & Cetak-AKO'
 
 jobs:
   build-and-release:
@@ -86,7 +86,7 @@ jobs:
           KBM_KEY_ALIAS: ${{ secrets.KBM_KEY_ALIAS }}
           KBM_KEY_PASSWORD: ${{ secrets.KBM_KEY_PASSWORD }}
 
-      - name: 📱 Build APK App 2 - Owner Dashboard (Signed Release)
+      - name: 📱 Build APK App 2 - Cetak-AKO (Arus Kas Owner) (Signed Release)
         run: |
           cd apps/app2-owner/android
           chmod +x gradlew
@@ -114,12 +114,10 @@ jobs:
             TITLE="${{ github.event.inputs.release_name }} - $TAG"
           else
             TAG="${{ github.ref_name }}"
-            TITLE="KBM Printing Enterprise Suite — $TAG"
+            TITLE="Cetak-AKA & Cetak-AKO — $TAG"
           fi
-          NOTES_FILE="RELEASE_NOTES_${TAG}.md"
-          if [ ! -f "$NOTES_FILE" ]; then
-            NOTES_FILE=""
-          fi
+          NOTES_FILE="release-notes-generated.md"
+          bash .github/scripts/release-notes.sh "$TAG" "$NOTES_FILE"
           echo "tag=$TAG" >> $GITHUB_OUTPUT
           echo "title=$TITLE" >> $GITHUB_OUTPUT
           echo "notes_file=$NOTES_FILE" >> $GITHUB_OUTPUT
