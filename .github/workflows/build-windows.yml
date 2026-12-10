@@ -52,12 +52,12 @@ jobs:
             echo "⚠️ Secret VITE_GAS_URL belum diset, build akan menggunakan fallback URL."
           fi
 
-      - name: 🔨 Build App 1 - KBM Operasional (.exe Installer)
+      - name: 🔨 Build App 1 - Cetak-AKA (Arus Kas Admin) (.exe Installer)
         run: |
           cd apps/app1-operasional
           bun run electron:build:win
 
-      - name: 🔨 Build App 2 - KBM Owner (.exe Installer)
+      - name: 🔨 Build App 2 - Cetak-AKO (Arus Kas Owner) (.exe Installer)
         run: |
           cd apps/app2-owner
           bun run electron:build:win

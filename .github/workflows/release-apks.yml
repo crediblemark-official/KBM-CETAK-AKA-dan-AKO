@@ -73,7 +73,7 @@ jobs:
           cp keystore/kbm-release.jks apps/app1-operasional/android/app/kbm-release.jks
           cp keystore/kbm-release.jks apps/app2-owner/android/app/kbm-release.jks
 
-      - name: 📱 Build APK App 1 - KBM Operasional (Signed Release)
+      - name: 📱 Build APK App 1 - Cetak-AKA (Arus Kas Admin) (Signed Release)
         run: |
           cd apps/app1-operasional/android
           chmod +x gradlew

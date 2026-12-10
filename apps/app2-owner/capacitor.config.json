@@ -1,6 +1,6 @@
 {
   "appId": "com.kbm.owner",
-  "appName": "KBM Owner Dashboard",
+  "appName": "Cetak-AKO",
   "webDir": "dist",
   "bundledWebRuntime": false,
   "server": {

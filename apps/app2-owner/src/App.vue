@@ -6,8 +6,8 @@
     <!-- Proteksi Kunci Layar Bawaan Android -->
     <DeviceLockOverlay
       :model-value="!authStore.isAuthenticated"
-      role-title="Owner & Keuangan KBM"
-      title="KBM Owner"
+      role-title="Owner & Keuangan"
+      title="Cetak-AKO"
       description="Gunakan PIN, Pola, atau Sidik Jari untuk membuka aplikasi"
       @unlocked="handleUnlocked"
     />

@@ -1,6 +1,6 @@
 {
   "appId": "com.kbm.operasional",
-  "appName": "KBM Operasional",
+  "appName": "Cetak-AKA",
   "webDir": "dist",
   "bundledWebRuntime": false,
   "server": {

@@ -9,7 +9,7 @@ function createWindow() {
     height: 900,
     minWidth: 1024,
     minHeight: 650,
-    title: 'KBM Owner — Dashboard Keuangan & Laporan',
+    title: 'Cetak-AKO — Arus Kas Owner',
     autoHideMenuBar: true,
     webPreferences: {
       preload: path.join(__dirname, 'preload.cjs'),

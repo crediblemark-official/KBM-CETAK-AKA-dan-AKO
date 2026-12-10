@@ -2,8 +2,8 @@
   <div class="flex w-full h-full overflow-hidden bg-white">
     <!-- Desktop Sidebar (Direct Universal Shared Component) -->
     <DesktopSidebar
-      brand-title="KBM Dashboard"
-      brand-subtitle="Owner & Manajemen"
+      brand-title="Cetak-AKO"
+      brand-subtitle="Arus Kas Owner"
       brand-badge="Owner"
       :nav-items="navItems"
       :current-path="route.path"

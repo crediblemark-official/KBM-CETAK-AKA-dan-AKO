@@ -1,11 +1,11 @@
 {
   "name": "app2-owner",
   "private": true,
-  "version": "1.1.35",
+  "version": "1.1.36",
   "type": "module",
   "main": "electron/main.cjs",
   "author": "KBM Printing",
-  "description": "Dashboard Keuangan & Laporan KBM Owner",
+  "description": "Cetak-AKO (Arus Kas Owner)",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
@@ -41,7 +41,7 @@
   "build": {
     "electronVersion": "44.4.3",
     "appId": "com.kbmprinting.owner",
-    "productName": "KBM Owner",
+    "productName": "Cetak-AKO",
     "directories": {
       "output": "dist-electron"
     },
@@ -65,7 +65,7 @@
       "allowToChangeInstallationDirectory": true,
       "createDesktopShortcut": true,
       "createStartMenuShortcut": true,
-      "shortcutName": "KBM Owner"
+      "shortcutName": "Cetak-AKO"
     }
   }
 }

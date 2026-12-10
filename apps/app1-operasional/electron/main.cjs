@@ -9,7 +9,7 @@ function createWindow() {
     height: 850,
     minWidth: 960,
     minHeight: 600,
-    title: 'KBM Operasional — Percetakan Buku',
+    title: 'Cetak-AKA (Arus Kas Admin)',
     autoHideMenuBar: true,
     webPreferences: {
       preload: path.join(__dirname, 'preload.cjs'),

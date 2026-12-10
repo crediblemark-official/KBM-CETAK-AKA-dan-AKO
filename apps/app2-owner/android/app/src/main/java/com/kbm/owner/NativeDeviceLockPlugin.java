@@ -44,7 +44,7 @@ public class NativeDeviceLockPlugin extends Plugin {
                 return;
             }
 
-            String title = call.getString("title", "KBM Owner");
+            String title = call.getString("title", "Cetak-AKO");
             String description = call.getString("description", "Gunakan PIN, Pola, atau Sidik Jari untuk membuka aplikasi");
 
             Intent intent = km.createConfirmDeviceCredentialIntent(title, description);

@@ -4,8 +4,8 @@
     <div class="flex w-full h-full min-h-screen bg-white">
       <DesktopSidebar
         v-if="showSidebar"
-        brand-title="KBM Operasional"
-        brand-subtitle="Order & Percetakan Buku"
+        brand-title="Cetak-AKA"
+        brand-subtitle="Arus Kas Admin"
         brand-badge="Ops"
         :nav-items="navItems"
         :current-path="route.path"
@@ -51,8 +51,8 @@
     <!-- Proteksi Kunci Layar Bawaan Android -->
     <DeviceLockOverlay
       :model-value="!authStore.isAuthenticated"
-      role-title="KBM Operasional Percetakan"
-      title="KBM Operasional"
+      role-title="Admin & Operasional"
+      title="Cetak-AKA"
       description="Gunakan PIN, Pola, atau Sidik Jari untuk membuka aplikasi"
       @unlocked="handleUnlocked"
     />
